@@ -1,0 +1,118 @@
+{
+  "name": "code-notes",
+  "displayName": "Code Notes",
+  "description": "Annotate code with inline notes — visible as gutter icons, hoverable, and browsable in a sidebar panel.",
+  "version": "0.1.0",
+  "publisher": "code-notes",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "codeNotes.addNote",
+        "title": "Add Note",
+        "category": "Code Notes"
+      },
+      {
+        "command": "codeNotes.editNote",
+        "title": "Edit Note",
+        "category": "Code Notes"
+      },
+      {
+        "command": "codeNotes.removeNote",
+        "title": "Remove Note",
+        "category": "Code Notes"
+      },
+      {
+        "command": "codeNotes.goToNote",
+        "title": "Go to Note",
+        "category": "Code Notes"
+      },
+      {
+        "command": "codeNotes.refreshNotes",
+        "title": "Refresh Notes",
+        "category": "Code Notes",
+        "icon": "$(refresh)"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "codeNotes.addNote",
+          "when": "editorTextFocus",
+          "group": "codeNotes@1"
+        },
+        {
+          "command": "codeNotes.editNote",
+          "when": "editorTextFocus && codeNotes.lineHasNote",
+          "group": "codeNotes@2"
+        },
+        {
+          "command": "codeNotes.removeNote",
+          "when": "editorTextFocus && codeNotes.lineHasNote",
+          "group": "codeNotes@3"
+        }
+      ],
+      "view/title": [
+        {
+          "command": "codeNotes.refreshNotes",
+          "when": "view == codeNotesView",
+          "group": "navigation"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "codeNotes.editNote",
+          "when": "view == codeNotesView && viewItem == noteItem",
+          "group": "inline@1"
+        },
+        {
+          "command": "codeNotes.removeNote",
+          "when": "view == codeNotesView && viewItem == noteItem",
+          "group": "inline@2"
+        },
+        {
+          "command": "codeNotes.goToNote",
+          "when": "view == codeNotesView && viewItem == noteItem",
+          "group": "navigation"
+        }
+      ]
+    },
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "codeNotes",
+          "title": "Code Notes",
+          "icon": "resources/icons/note-panel.svg"
+        }
+      ]
+    },
+    "views": {
+      "codeNotes": [
+        {
+          "id": "codeNotesView",
+          "name": "Notes"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "@vscode/vsce": "^3.0.0",
+    "typescript": "^5.3.0"
+  }
+}
