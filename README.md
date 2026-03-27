@@ -1,4 +1,4 @@
-# Sidenote
+# CodeQuill
 
 Annotate your code with inline notes — without touching the source files.
 
@@ -19,7 +19,7 @@ Notes are stored in `.vscode/notes.json` — a plain JSON file that lives in you
 - **Inline annotations** — collapsed `▸` caret expands to `▾ note text` when your cursor is on the line
 - **Gutter icons** — blue note marker in the gutter for quick scanning
 - **Hover card** — full note content with Edit and Remove actions
-- **Sidebar panel** — all notes grouped by file in the "Code Notes" activity bar
+- **Sidebar panel** — all notes grouped by file in the "CodeQuill" activity bar
 - **Line tracking** — notes follow their code when you insert or delete lines above them
 - **Anchor recovery** — if code shifts between sessions, notes relocate by matching their original text
 - **File rename support** — rename a file and its notes move with it
@@ -30,8 +30,8 @@ Notes are stored in `.vscode/notes.json` — a plain JSON file that lives in you
 ### From source
 
 ```bash
-git clone https://github.com/skonkalmatt/sidenote.git
-cd sidenote
+git clone https://github.com/skonkalmatt/codequill.git
+cd codequill
 npm install
 npm run compile
 ```
@@ -42,7 +42,7 @@ Then open the folder in VS Code and press `F5` to launch the Extension Developme
 
 ```bash
 npm run package
-code --install-extension sidenote-0.1.0.vsix
+code --install-extension codequill-0.1.0.vsix
 ```
 
 ## Usage
@@ -58,7 +58,7 @@ code --install-extension sidenote-0.1.0.vsix
 
 - **Inline**: Look for the `▸` caret after annotated lines. Click on the line to expand it.
 - **Hover**: Hover over any annotated line to see the full note.
-- **Sidebar**: Click the Code Notes icon in the activity bar to browse all notes grouped by file.
+- **Sidebar**: Click the CodeQuill icon in the activity bar to browse all notes grouped by file.
 
 ### Editing a note
 

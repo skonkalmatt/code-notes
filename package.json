@@ -1,13 +1,13 @@
 {
-  "name": "sidenote",
-  "displayName": "Sidenote",
+  "name": "codequill",
+  "displayName": "CodeQuill",
   "description": "Annotate code with inline notes — collapsible carets, gutter icons, and a sidebar panel. Notes stored in plain JSON for tool interop.",
   "version": "0.1.0",
   "publisher": "skonkalmatt",
   "icon": "resources/icons/icon.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/skonkalmatt/code-notes"
+    "url": "https://github.com/skonkalmatt/sidenote"
   },
   "engines": {
     "vscode": "^1.85.0"
@@ -24,27 +24,27 @@
       {
         "command": "codeNotes.addNote",
         "title": "Add Note",
-        "category": "Code Notes"
+        "category": "CodeQuill"
       },
       {
         "command": "codeNotes.editNote",
         "title": "Edit Note",
-        "category": "Code Notes"
+        "category": "CodeQuill"
       },
       {
         "command": "codeNotes.removeNote",
         "title": "Remove Note",
-        "category": "Code Notes"
+        "category": "CodeQuill"
       },
       {
         "command": "codeNotes.goToNote",
         "title": "Go to Note",
-        "category": "Code Notes"
+        "category": "CodeQuill"
       },
       {
         "command": "codeNotes.refreshNotes",
         "title": "Refresh Notes",
-        "category": "Code Notes",
+        "category": "CodeQuill",
         "icon": "$(refresh)"
       }
     ],
@@ -95,7 +95,7 @@
       "activitybar": [
         {
           "id": "codeNotes",
-          "title": "Code Notes",
+          "title": "CodeQuill",
           "icon": "resources/icons/note-panel.svg"
         }
       ]
