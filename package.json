@@ -1,9 +1,14 @@
 {
-  "name": "code-notes",
-  "displayName": "Code Notes",
-  "description": "Annotate code with inline notes — visible as gutter icons, hoverable, and browsable in a sidebar panel.",
+  "name": "sidenote",
+  "displayName": "Sidenote",
+  "description": "Annotate code with inline notes — collapsible carets, gutter icons, and a sidebar panel. Notes stored in plain JSON for tool interop.",
   "version": "0.1.0",
-  "publisher": "code-notes",
+  "publisher": "skonkalmatt",
+  "icon": "resources/icons/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/skonkalmatt/code-notes"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },

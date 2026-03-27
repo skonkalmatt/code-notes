@@ -1,6 +1,6 @@
-# Code Notes
+# Sidenote
 
-A VS Code extension that lets you annotate your code with inline notes — without touching the source files.
+Annotate your code with inline notes — without touching the source files.
 
 ![demo](https://img.shields.io/badge/status-beta-blue)
 
@@ -30,8 +30,8 @@ Notes are stored in `.vscode/notes.json` — a plain JSON file that lives in you
 ### From source
 
 ```bash
-git clone https://github.com/skonkalmatt/code-notes.git
-cd code-notes
+git clone https://github.com/skonkalmatt/sidenote.git
+cd sidenote
 npm install
 npm run compile
 ```
@@ -42,7 +42,7 @@ Then open the folder in VS Code and press `F5` to launch the Extension Developme
 
 ```bash
 npm run package
-code --install-extension code-notes-0.1.0.vsix
+code --install-extension sidenote-0.1.0.vsix
 ```
 
 ## Usage
